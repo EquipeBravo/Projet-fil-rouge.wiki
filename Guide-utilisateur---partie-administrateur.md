@@ -39,4 +39,11 @@ Si vous cliquez sur modifier, vous retrouvez cette écran, qui permet de modifie
 
 Enfin le bouton supprimer, permet d’effacer la photo et les informations qui ont été saisies avec celle-ci. 
 
-## Catégorie
+## Catégories
+
+En cliquant, sur le bouton catégorie, vous arrivez sur cet écran :
+
+Il liste par défaut les différentes catégories que vous avez saisies. 
+Si vous souhaitez saisir une nouvelle catégorie, vous cliquez sur ce même bouton :
+
+Vous devez ici de saisir le nom de la catégorie et valider ensuite. 
