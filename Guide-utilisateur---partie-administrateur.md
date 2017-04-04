@@ -15,11 +15,14 @@ La barre de navigation vous permettra à tout moment de :
 * La partie matchs.
 * Le bouton de déconnexion 
 * Le pied de page comporte des raccourcis vers toutes les fonctions vu aux préalables.
+
 ![](http://img4.hostingpics.net/pics/484524accueiladmin.png)
 
 ## Membres
 
 La partie membre vous permet de consulter les informations détaillées du compte en cliquant sur le bouton bleu info. Vous verrez alors le détail du compte de l’utilisateur.
+
+![](http://img4.hostingpics.net/pics/906673membre.png)
 
 Vous pouvez aussi depuis cette page modifier l’utilisateur. 
 
