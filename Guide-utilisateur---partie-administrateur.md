@@ -20,4 +20,8 @@ Vous pouvez aussi depuis cette page modifier l’utilisateur.
 
 Enfin, vous pouvez supprimer un utilisateur en cliquant sur supprimer en rouge. 
 
-## Club
+## A propos
+
+En cliquant sur le bouton « à propos», vous pouvez modifier les valeurs du club.
+
+Galerie
