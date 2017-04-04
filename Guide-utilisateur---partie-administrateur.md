@@ -15,7 +15,7 @@ La barre de navigation vous permettra à tout moment de :
 * La partie matchs.
 * Le bouton de déconnexion 
 * Le pied de page comporte des raccourcis vers toutes les fonctions vu aux préalables.
-![accueil](http://www.hostingpics.net/viewer.php?id=484524accueiladmin.png)
+![](http://img4.hostingpics.net/pics/484524accueiladmin.png)
 
 ## Membres
 
