@@ -47,3 +47,13 @@ Il liste par défaut les différentes catégories que vous avez saisies.
 Si vous souhaitez saisir une nouvelle catégorie, vous cliquez sur ce même bouton :
 
 Vous devez ici de saisir le nom de la catégorie et valider ensuite. 
+
+## Equipes
+
+Ici, vous retrouvez une liste des équipes avec la date de reprise de l’entrainement, le jour d’entrainement et l’horaire d’entrainement. Vous pouvez aussi afficher les infos, éditer et supprimer une équipe. 
+
+IMPR ECRAN
+Dans le détail, vous affichez ici les informations de l’équipe. 
+IMPR ECRAN 
+Ici, vous pouvez modifier l’équipe et les informations. 
+Vous pouvez aussi supprimer une équipe si nécessaire.
