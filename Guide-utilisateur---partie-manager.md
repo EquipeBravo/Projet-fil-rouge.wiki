@@ -36,3 +36,7 @@ Ensuite vous pouvez cliquer sur « retour à la liste »
 Vous pouvez ensuite cliquer sur modifier pour changer des informations ou sur supprimer. 
 
 ## A propos
+
+Une note concernant le club de handball.
+Vous pouvez modifier cette note en cliquant sur le bouton modifier ou supprimer en bas de l’écran.
+IMPR ECRAN
