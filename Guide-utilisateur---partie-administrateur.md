@@ -15,3 +15,9 @@ La barre de navigation vous permettra à tout moment de :
 ## Membres
 
 La partie membre vous permet de consulter les informations détaillées du compte en cliquant sur le bouton bleu info. Vous verrez alors le détail du compte de l’utilisateur.
+
+Vous pouvez aussi depuis cette page modifier l’utilisateur. 
+
+Enfin, vous pouvez supprimer un utilisateur en cliquant sur supprimer en rouge. 
+
+## Club
