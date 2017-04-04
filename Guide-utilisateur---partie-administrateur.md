@@ -11,3 +11,7 @@ La barre de navigation vous permettra à tout moment de :
 * La partie équipe. Celle-ci est dynamique et reprend les différentes équipes qui ont été saisies dans la base de données, dans le menu.
 * La partie événements.
 * La partie matchs.
+
+## Membres
+
+La partie membre vous permet de consulter les informations détaillées du compte en cliquant sur le bouton bleu info. Vous verrez alors le détail du compte de l’utilisateur.
