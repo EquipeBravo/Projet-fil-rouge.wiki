@@ -38,3 +38,5 @@ Depuis, cette page, vous pouvez consulter le détail de la photo ainsi que la mo
 Si vous cliquez sur modifier, vous retrouvez cette écran, qui permet de modifier tous les champs ainsi que la photo, si vous le souhaitez. 
 
 Enfin le bouton supprimer, permet d’effacer la photo et les informations qui ont été saisies avec celle-ci. 
+
+## Catégorie
