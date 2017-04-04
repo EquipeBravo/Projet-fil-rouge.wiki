@@ -21,7 +21,9 @@ Vous pouvez aussi cliquer plus le bouton « plus d’infos »
 ![](http://img4.hostingpics.net/pics/391423planningmanager.png)
 
 Enfin en bas à droite, vous avez accès au bouton « nouveau match » 
-IMPR ECRAN
+
+![](http://img4.hostingpics.net/pics/431340nouveaumatch.png)
+
 Et enfin cliquer sur « retour à la liste » pour revenir à l’écran précédent. 
 
 ## Les équipes
