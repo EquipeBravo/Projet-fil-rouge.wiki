@@ -90,9 +90,13 @@ Cette partie vous permet de voir tous les matchs déjà enregistrés sur le site
 ![](http://img4.hostingpics.net/pics/289151matchs.png)
 
 Depuis cet écran, vous pouvez cliquer sur infos, pour voir le détail du match 
-IMPR ECRAN
+
+![](http://img4.hostingpics.net/pics/714680detailmatch.png)
+
 Vous pouvez cliquer sur éditer pour modifier les infos du match
-IMPR ECRAN
+
+![](http://img4.hostingpics.net/pics/868749modifmatch.png)
+
 Vous pouvez cliquer sur supprimer pour effacer le match
 
 
