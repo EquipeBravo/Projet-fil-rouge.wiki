@@ -40,3 +40,22 @@ Vous pouvez ensuite cliquer sur modifier pour changer des informations ou sur su
 Une note concernant le club de handball.
 Vous pouvez modifier cette note en cliquant sur le bouton modifier ou supprimer en bas de l’écran.
 IMPR ECRAN
+
+
+## Contactez-nous
+
+IMPR ECRAN
+Cette partie reprend les informations principales du club de handball comme l’adresse de la salle et du secrétariat. 
+Vous pouvez aussi envoyer un message à destination des représentants du club de handball. 
+
+
+## Inscription
+
+Cette partie permet à tout le monde de s’inscrire sur le site, que l’on soit membre du club ou non. 
+Tous les champs sont obligatoires et le mot de passe doit comporter au moins 8 caractères (lettres minuscule et majuscule, sans accents, chiffres ou caractères spéciaux '@$*#!_').
+
+
+## Connexion
+
+La partie connexion permet de se connecter au site internet. 
+Pour cela il vous faut saisir son adresse email et son mot de passe. 
