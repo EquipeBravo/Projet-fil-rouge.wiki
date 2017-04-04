@@ -31,6 +31,7 @@ Enfin, vous pouvez supprimer un utilisateur en cliquant sur supprimer en rouge.
 ## A propos
 
 En cliquant sur le bouton « à propos», vous pouvez modifier les valeurs du club.
+
 ![](http://img4.hostingpics.net/pics/930368apropos.png)
 
 ## Galerie
@@ -54,12 +55,15 @@ En cliquant, sur le bouton catégorie, vous arrivez sur cet écran :
 
 Il liste par défaut les différentes catégories que vous avez saisies. 
 Si vous souhaitez saisir une nouvelle catégorie, vous cliquez sur ce même bouton :
+
 ![](http://img4.hostingpics.net/pics/797963categories.png)
+
 Vous devez ici saisir le nom de la catégorie et valider ensuite. 
 
 ## Equipes
 
 Ici, vous retrouvez une liste des équipes avec la date de reprise de l’entrainement, le jour d’entrainement et l’horaire d’entrainement. Vous pouvez aussi afficher les infos, éditer et supprimer une équipe. 
+
 ![](http://img4.hostingpics.net/pics/163370equipes.png)
 
 Dans le détail, vous affichez ici les informations de l’équipe. 
@@ -82,7 +86,9 @@ Ou sinon, vous pouvez cliquer sur « retour à la liste »
 ## Matchs
 
 Cette partie vous permet de voir tous les matchs déjà enregistrés sur le site.
-IMPR ECRAN
+
+![](http://img4.hostingpics.net/pics/289151matchs.png)
+
 Depuis cet écran, vous pouvez cliquer sur infos, pour voir le détail du match 
 IMPR ECRAN
 Vous pouvez cliquer sur éditer pour modifier les infos du match
