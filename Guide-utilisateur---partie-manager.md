@@ -34,3 +34,5 @@ IMPR ECRAN
 Si vous cliquez sur la photo, celle-ci est agrandit et un menu permet de naviguer entre les photos.  
 Ensuite vous pouvez cliquer sur « retour à la liste »
 Vous pouvez ensuite cliquer sur modifier pour changer des informations ou sur supprimer. 
+
+## A propos
