@@ -21,3 +21,16 @@ IMPR ECRAN
 Et enfin cliquer sur « retour à la liste » pour revenir à l’écran précédent. 
 
 ## Les équipes
+
+Le menu est dynamique, c’est-à-dire qu’il permet d’accéder directement, soit à toutes les équipes, soit à une équipe en particulier.
+IMPR ECRAN
+Cette page reprend toutes les équipes enregistrées en base de données. 
+IMPR ECRAN
+Vous pouvez cliquer sur le bouton info pour avoir les informations concernant l’équipe, comme les jours et horaires d’entrainements. 
+Vous pouvez cliquer ensuite sur « retour à la liste » pour revenir en arrière. 
+IMPR ECRAN
+Le second bouton est celui de la galerie photo. Il vous permet de voir les photos de l’équipe qui a été sélectionnées.  
+IMPR ECRAN
+Si vous cliquez sur la photo, celle-ci est agrandit et un menu permet de naviguer entre les photos.  
+Ensuite vous pouvez cliquer sur « retour à la liste »
+Vous pouvez ensuite cliquer sur modifier pour changer des informations ou sur supprimer. 
