@@ -15,7 +15,7 @@ La barre de navigation vous permettra à tout moment de :
 * La partie matchs.
 * Le bouton de déconnexion 
 * Le pied de page comporte des raccourcis vers toutes les fonctions vu aux préalables.
-
+![accueil](http://hpics.li/3406c38)
 
 ## Membres
 
