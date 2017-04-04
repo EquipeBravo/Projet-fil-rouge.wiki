@@ -80,3 +80,11 @@ IMPR ECRAN
 Vous pouvez cliquer sur éditer pour modifier les infos du match
 IMPR ECRAN
 Vous pouvez cliquer sur supprimer pour effacer le match
+
+
+Enfin le logo ASPTT, tout à gauche permet de revenir à l’écran principal du site internet du coté public. 
+Et le logo de la maison permet de revenir à l’écran principal du site internet coté administrateur.
+
+Enfin, à droite, nous retrouvons le bouton déconnexion de l’administrateur.
+
+Le pied de page comporte des raccourcis vers toutes les fonctions vu aux préalables.
