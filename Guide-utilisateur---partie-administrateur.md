@@ -37,14 +37,16 @@ En cliquant sur le bouton « à propos», vous pouvez modifier les valeurs du cl
 ## Galerie
 
 Les photos déjà enregistrées en base apparaissent ici. Vous pouvez ajouter une photo,  les consulter, les modifier et les supprimer.
-Pour enregistrer une nouvelle photo, vous devrez cliquer sur créer un nouveau fichier :
+
+![](http://img4.hostingpics.net/pics/212786galerie.png)
+
+Pour enregistrer une nouvelle photo, vous devrez cliquer sur créer un nouveau fichier.
 Vous saisissez le nom du fichier, le type du fichier, la balise alt, vous liez cette photo à l’équipe que vous souhaitez et enfin, vous recherchez sur votre ordinateur en cliquant sur « choisissez un fichier » la photo que vous voulez mettre en ligne.
 Une fois tous les champs renseigné, vous cliquez sur valider pour effectuer l’opération.  
 
-Le bouton détail permet d’accéder au détail de la photo :
-
-
+Le bouton détail permet d’accéder au détail de la photo 
 Depuis, cette page, vous pouvez consulter le détail de la photo ainsi que la modifier ou la supprimer et revenir à la liste de photos.
+
 Si vous cliquez sur modifier, vous retrouvez cette écran, qui permet de modifier tous les champs ainsi que la photo, si vous le souhaitez. 
 
 Enfin le bouton supprimer, permet d’effacer la photo et les informations qui ont été saisies avec celle-ci. 
