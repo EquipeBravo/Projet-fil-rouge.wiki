@@ -55,7 +55,7 @@ En cliquant, sur le bouton catégorie, vous arrivez sur cet écran :
 Il liste par défaut les différentes catégories que vous avez saisies. 
 Si vous souhaitez saisir une nouvelle catégorie, vous cliquez sur ce même bouton :
 ![](http://img4.hostingpics.net/pics/797963categories.png)
-Vous devez ici de saisir le nom de la catégorie et valider ensuite. 
+Vous devez ici saisir le nom de la catégorie et valider ensuite. 
 
 ## Equipes
 
