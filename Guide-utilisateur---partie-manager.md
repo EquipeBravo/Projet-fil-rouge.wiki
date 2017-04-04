@@ -14,10 +14,12 @@ La barre de navigation vous permettra à tout moment de :
 
 ## Plannings
 
-IMPR ECRAN
 Le planning affiche les matchs de la semaine en cours. Il est dynamique. 
 Avec un menu fléché en bas de la page, le manager peut passer d’une semaine à l’autre. 
 Vous pouvez aussi cliquer plus le bouton « plus d’infos »
+
+![](http://img4.hostingpics.net/pics/391423planningmanager.png)
+
 Enfin en bas à droite, vous avez accès au bouton « nouveau match » 
 IMPR ECRAN
 Et enfin cliquer sur « retour à la liste » pour revenir à l’écran précédent. 
