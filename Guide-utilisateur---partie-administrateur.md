@@ -4,13 +4,18 @@ La page d’accueil de la partie administrateur affiche un récapitulatif et des
 
 La barre de navigation vous permettra à tout moment de :
 
-* Découvrir la partie membres. Celle-ci est composée de trois sous parties (Admin, joueur et manager)
-* Accéder à la partie club, qui est composée de deux sous parties (Historique et valeurs du club)
+* Le logo ASPTT, tout à gauche permet de revenir à l’écran principal du site internet du coté public. 
+* Celui de la maison permet de revenir à l’écran principal du site internet coté administrateur.
+* Découvrir la partie membres. Celle-ci est composée de trois sous parties (Admin, joueur et manager).
+* Accéder à la partie club, qui est composée de deux sous parties (Historique et valeurs du club).
 * La partie galerie, qui permet à l’administrateur de saisir les photos.
 * La partie catégories, qui concerne les différentes équipes de hand du club. 
 * La partie équipe. Celle-ci est dynamique et reprend les différentes équipes qui ont été saisies dans la base de données, dans le menu.
 * La partie événements.
 * La partie matchs.
+* Le bouton de déconnexion 
+* Le pied de page comporte des raccourcis vers toutes les fonctions vu aux préalables.
+
 
 ## Membres
 
@@ -82,9 +87,4 @@ IMPR ECRAN
 Vous pouvez cliquer sur supprimer pour effacer le match
 
 
-Enfin le logo ASPTT, tout à gauche permet de revenir à l’écran principal du site internet du coté public. 
-Et le logo de la maison permet de revenir à l’écran principal du site internet coté administrateur.
 
-Enfin, à droite, nous retrouvons le bouton déconnexion de l’administrateur.
-
-Le pied de page comporte des raccourcis vers toutes les fonctions vu aux préalables.
