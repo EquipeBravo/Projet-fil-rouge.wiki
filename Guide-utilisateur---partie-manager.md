@@ -10,6 +10,8 @@ La barre de navigation vous permettra à tout moment de :
 * Prendre les coordonnées du club.
 * Retourner à la page d'accueil.
 
+![](http://img4.hostingpics.net/pics/756852accueilmanager.png)
+
 ## Plannings
 
 IMPR ECRAN
