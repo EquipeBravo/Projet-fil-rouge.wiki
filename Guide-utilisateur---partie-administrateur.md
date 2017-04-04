@@ -57,3 +57,17 @@ Dans le détail, vous affichez ici les informations de l’équipe.
 IMPR ECRAN 
 Ici, vous pouvez modifier l’équipe et les informations. 
 Vous pouvez aussi supprimer une équipe si nécessaire.
+
+## Evénements 
+
+Cette partie vous permet de voir les événements déjà enregistrés.
+IMPR ECRAN
+Cet écran permet d’avoir des informations complémentaires sur l’événement, en cliquant sur le bouton info. 
+Vous pouvez ensuite, cliquer sur le bouton modifier, pour mettre à jour l’événement.
+IMPR ECRAN
+Et enfin, vous pouvez supprimer un événement. 
+Vous pouvez en saisir un nouveau en cliquant sur le bouton « nouvel évènement ». 
+IMPR ECRAN
+A ce moment-là, il faut saisir le nom de l’événement et la date puis cliquer sur valider.
+Ou sinon, vous pouvez cliquer sur « retour à la liste »
+
