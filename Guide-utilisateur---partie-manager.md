@@ -44,12 +44,9 @@ Vous pouvez ensuite cliquer sur modifier pour changer des informations ou sur su
 
 Une note concernant le club de handball.
 Vous pouvez modifier cette note en cliquant sur le bouton modifier ou supprimer en bas de l’écran.
-IMPR ECRAN
-
 
 ## Contactez-nous
 
-IMPR ECRAN
 Cette partie reprend les informations principales du club de handball comme l’adresse de la salle et du secrétariat. 
 Vous pouvez aussi envoyer un message à destination des représentants du club de handball. 
 
