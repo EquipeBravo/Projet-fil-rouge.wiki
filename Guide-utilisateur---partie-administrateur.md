@@ -71,3 +71,12 @@ IMPR ECRAN
 A ce moment-là, il faut saisir le nom de l’événement et la date puis cliquer sur valider.
 Ou sinon, vous pouvez cliquer sur « retour à la liste »
 
+## Matchs
+
+Cette partie vous permet de voir tous les matchs déjà enregistrés sur le site.
+IMPR ECRAN
+Depuis cet écran, vous pouvez cliquer sur infos, pour voir le détail du match 
+IMPR ECRAN
+Vous pouvez cliquer sur éditer pour modifier les infos du match
+IMPR ECRAN
+Vous pouvez cliquer sur supprimer pour effacer le match
