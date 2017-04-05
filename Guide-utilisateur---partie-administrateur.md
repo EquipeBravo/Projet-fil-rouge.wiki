@@ -1,8 +1,8 @@
 # Partie administrateur
 
-La page d’accueil de la partie administrateur affiche un récapitulatif et des liens rapides pour ajouter une photo, un match  ou un événement. 
+La page d’accueil de la partie administrateur affiche un récapitulatif et des liens rapides pour ajouter une photo, un match ou un événement.
 
-La barre de navigation vous permettra à tout moment de :
+La barre de navigation :
 
 * Le logo ASPTT, tout à gauche permet de revenir à l’écran principal du site internet du coté public. 
 * Celui de la maison permet de revenir à l’écran principal du site internet coté administrateur.
@@ -13,30 +13,31 @@ La barre de navigation vous permettra à tout moment de :
 * La partie équipe. Celle-ci est dynamique et reprend les différentes équipes qui ont été saisies dans la base de données, dans le menu.
 * La partie événements.
 * La partie matchs.
-* Le bouton de déconnexion 
+* Le bouton de déconnexion. 
 * Le pied de page comporte des raccourcis vers toutes les fonctions vu aux préalables.
 
 ![](http://img4.hostingpics.net/pics/484524accueiladmin.png)
 
 ## Membres
 
-La partie membre vous permet de consulter les informations détaillées du compte en cliquant sur le bouton bleu info. Vous verrez alors le détail du compte de l’utilisateur.
+La partie membres vous permet de consulter les informations détaillées du compte en cliquant sur le bouton bleu info. Vous verrez alors le détail du compte de l’utilisateur.
 
 ![](http://img4.hostingpics.net/pics/906673membre.png)
 
 Vous pouvez aussi depuis cette page modifier l’utilisateur. 
 
-Enfin, vous pouvez supprimer un utilisateur en cliquant sur supprimer en rouge. 
+Enfin, vous pouvez supprimer un utilisateur en cliquant sur le bouton Supprimer en rouge. 
 
 ## A propos
 
-En cliquant sur le bouton « à propos», vous pouvez modifier les valeurs du club.
+En cliquant sur le bouton « À propos», vous pouvez modifier les valeurs du club.
 
 ![](http://img4.hostingpics.net/pics/930368apropos.png)
 
 ## Galerie
 
-Les photos déjà enregistrées en base apparaissent ici. Vous pouvez ajouter une photo,  les consulter, les modifier et les supprimer.
+Les photos déjà enregistrées en base apparaissent ici. 
+Vous pouvez ajouter une photo,  les consulter, les modifier et les supprimer.
 
 ![](http://img4.hostingpics.net/pics/212786galerie.png)
 
@@ -47,7 +48,7 @@ Une fois tous les champs renseigné, vous cliquez sur valider pour effectuer l�
 Le bouton détail permet d’accéder au détail de la photo 
 Depuis, cette page, vous pouvez consulter le détail de la photo ainsi que la modifier ou la supprimer et revenir à la liste de photos.
 
-Si vous cliquez sur modifier, vous retrouvez cette écran, qui permet de modifier tous les champs ainsi que la photo, si vous le souhaitez. 
+Si vous cliquez sur modifier, vous retrouvez cet écran, qui permet de modifier tous les champs ainsi que la photo, si vous le souhaitez. 
 
 Enfin le bouton supprimer, permet d’effacer la photo et les informations qui ont été saisies avec celle-ci. 
 
@@ -81,7 +82,7 @@ Cette partie vous permet de voir les événements déjà enregistrés.
 Cet écran permet d’avoir des informations complémentaires sur l’événement, en cliquant sur le bouton info. 
 Vous pouvez ensuite, cliquer sur le bouton modifier, pour mettre à jour l’événement.
 Et enfin, vous pouvez supprimer un événement. 
-Vous pouvez en saisir un nouveau en cliquant sur le bouton « nouvel évènement ». 
+Vous pouvez en saisir un nouveau en cliquant sur le bouton « nouvel événement ». 
 
 ![](http://img4.hostingpics.net/pics/389016newevent.png)
 
@@ -94,15 +95,15 @@ Cette partie vous permet de voir tous les matchs déjà enregistrés sur le site
 
 ![](http://img4.hostingpics.net/pics/289151matchs.png)
 
-Depuis cet écran, vous pouvez cliquer sur infos, pour voir le détail du match 
+Depuis cet écran, vous pouvez cliquer sur infos, pour voir le détail du match. 
 
 ![](http://img4.hostingpics.net/pics/714680detailmatch.png)
 
-Vous pouvez cliquer sur éditer pour modifier les infos du match
+Vous pouvez cliquer sur éditer pour modifier les infos du match.
 
 ![](http://img4.hostingpics.net/pics/868749modifmatch.png)
 
-Vous pouvez cliquer sur supprimer pour effacer le match
+Vous pouvez cliquer sur supprimer pour effacer le match.
 
 
 
