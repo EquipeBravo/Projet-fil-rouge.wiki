@@ -7,7 +7,7 @@ La barre de navigation :
 * Le logo ASPTT, tout à gauche permet de revenir à l’écran principal du site internet du coté public. 
 * Celui de la maison permet de revenir à l’écran principal du site internet coté administrateur.
 * Découvrir la partie membres. Celle-ci est composée de sous parties (ex. : admin, joueur, manager ...).
-* Accéder à la partie club, qui est composée de deux sous parties (Historique et valeurs du club).
+* Accéder à la partie à propos du club.
 * La partie galerie, qui permet à l’administrateur de saisir les photos.
 * La partie catégories, qui concerne les différentes équipes de hand du club. 
 * La partie équipe. Celle-ci est dynamique et reprend les différentes équipes qui ont été saisies dans la base de données, dans le menu.
