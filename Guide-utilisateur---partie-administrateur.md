@@ -10,7 +10,7 @@ La barre de navigation :
 * Accéder à la partie à propos du club.
 * La partie galerie, qui permet à l’administrateur de saisir les photos.
 * La partie catégories, qui concerne les différentes équipes de hand du club. 
-* La partie équipe. Celle-ci est dynamique et reprend les différentes équipes qui ont été saisies dans la base de données, dans le menu.
+* La partie équipe. Celle-ci reprend les différentes équipes qui ont été saisies dans la base de données, dans le menu.
 * La partie événements.
 * La partie matchs.
 * Le bouton de déconnexion. 
