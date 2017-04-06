@@ -1,12 +1,12 @@
 # Partie administrateur
 
-La page d’accueil de la partie administrateur affiche un récapitulatif et des liens rapides pour ajouter une photo, un match ou un événement.
+La page d’accueil de la partie administrateur affiche un récapitulatif et des liens rapides pour ajouter une photo, un match, un événement ou une info à propos.
 
 La barre de navigation :
 
 * Le logo ASPTT, tout à gauche permet de revenir à l’écran principal du site internet du coté public. 
 * Celui de la maison permet de revenir à l’écran principal du site internet coté administrateur.
-* Découvrir la partie membres. Celle-ci est composée de trois sous parties (Admin, joueur et manager).
+* Découvrir la partie membres. Celle-ci est composée de sous parties (ex. : admin, joueur, manager ...).
 * Accéder à la partie club, qui est composée de deux sous parties (Historique et valeurs du club).
 * La partie galerie, qui permet à l’administrateur de saisir les photos.
 * La partie catégories, qui concerne les différentes équipes de hand du club. 
