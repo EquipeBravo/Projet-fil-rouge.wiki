@@ -28,7 +28,7 @@ Et enfin cliquer sur « retour à la liste » pour revenir à l’écran précé
 
 ## Les équipes
 
-Le menu est dynamique, c’est-à-dire qu’il permet d’accéder directement, soit à toutes les équipes, soit à une équipe en particulier.
+Le menu est dynamique, c’est-à-dire qu’il permet d’accéder directement, soit à toutes les équipes, soit à les équipes d'une categorie en particulier.
 
 ![](http://img4.hostingpics.net/pics/503281equipemanager.png)
 
