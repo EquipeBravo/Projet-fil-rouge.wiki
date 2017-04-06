@@ -33,7 +33,7 @@ Le menu est dynamique, c’est-à-dire qu’il permet d’accéder directement, 
 ![](http://img4.hostingpics.net/pics/503281equipemanager.png)
 
 Cette page reprend toutes les équipes enregistrées en base de données. 
-Vous pouvez cliquer sur le bouton info pour avoir les informations concernant l’équipe, comme les jours et horaires des entraînements. 
+Vous pouvez cliquer sur le nom d'une équipe pour avoir les informations concernant l’équipe, comme les jours et horaires des entraînements. 
 Vous pouvez cliquer ensuite sur « retour à la liste » pour revenir en arrière. 
 Le second bouton est celui de la galerie photo. Il vous permet de voir les photos de l’équipe qui a été sélectionnée.  
 Si vous cliquez sur la photo, celle-ci est agrandie et un menu permet de naviguer entre les photos.  
