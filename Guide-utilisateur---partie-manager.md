@@ -50,6 +50,8 @@ Vous pouvez modifier cette note en cliquant sur le bouton modifier ou supprimer 
 Cette partie reprend les informations principales du club de handball comme l’adresse de la salle et du secrétariat. 
 Vous pouvez aussi envoyer un message à destination des représentants du club de handball. 
 
+Sur cette page on affiche aussi la liste de membres du club (président, trésorier, ...) et leurs adresses.
+
 
 ## Inscription
 
